@@ -1,0 +1,11 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Local game save dumps
+*.bin
+*.dat
